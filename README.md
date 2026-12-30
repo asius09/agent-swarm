@@ -5,6 +5,12 @@
 
 Agent skills for deterministic, autonomous wireframe-to-UI construction sequences on minimal portfolios.
 
+## Proof of Work
+
+https://github.com/asius09/agent-swarm/raw/main/assets/demo.mp4
+
+> Recorded from [asius.in](https://www.asius.in) — autonomous agent cursors drafting hairline rails, typography frames, and theme-aware UI settlement. ([Direct video](./assets/demo.mp4))
+
 ## Install
 
 ```bash
@@ -20,8 +26,6 @@ Or browse on [skills.sh](https://www.skills.sh/asius09/agent-swarm/agent-swarm-r
 | [`agent-swarm-reveal`](./skills/agent-swarm-reveal/SKILL.md) | Autonomous-agent wireframe-to-UI construction sequence: cursor choreography, structural line drawing, localized blur materialization, section handoffs, and responsive opening motion. | [`choreography.md`](./skills/agent-swarm-reveal/references/choreography.md) |
 
 ## Construction Sequence
-
-`agent-swarm-reveal` drives a single normalized `0–6s` timeline with dependency-ordered tasks and clean interruption/reduced-motion recovery:
 
 ```mermaid
 flowchart LR
