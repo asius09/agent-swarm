@@ -7,9 +7,9 @@ Agent skills for deterministic, autonomous wireframe-to-UI construction sequence
 
 ## Proof of Work
 
-https://github.com/asius09/agent-swarm/raw/main/assets/demo.mp4
+![agent-swarm-reveal demo](./assets/demo.gif)
 
-> Recorded from [asius.in](https://www.asius.in) — autonomous agent cursors drafting hairline rails, typography frames, and theme-aware UI settlement. ([Direct video](./assets/demo.mp4))
+> Recorded from [asius.in](https://www.asius.in) — autonomous agent cursors drafting hairline rails, typography frames, and theme-aware UI settlement. ([Full MP4](./assets/demo.mp4))
 
 ## Install
 
