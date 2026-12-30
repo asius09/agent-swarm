@@ -5,6 +5,8 @@ description: Design, implement, and verify a deterministic autonomous-agent wire
 
 # Agent Swarm Reveal
 
+![agent-swarm-reveal demo](https://raw.githubusercontent.com/asius09/agent-swarm/main/assets/demo.gif)
+
 Read `references/choreography.md` before implementation. Inspect the repository, current branch, dirty files, actual UI, and motion dependencies before editing. Establish the approved static composition first, limit changes to the active brief, and preserve existing behavior outside scope.
 
 ## Workflow
